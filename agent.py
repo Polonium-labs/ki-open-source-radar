@@ -113,16 +113,12 @@ Hier sind die Rohdaten:
 {items_payload}
 """
 
-    response = client.models.generate_content(
+    interaction = client.interactions.create(
         model=MODEL_NAME,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            temperature=0.2,
-            max_output_tokens=2048,
-        ),
+        input=prompt,
     )
 
-    return (response.text or "").strip()
+    return (interaction.output_text or "").strip()
 
 
 def main() -> None:
