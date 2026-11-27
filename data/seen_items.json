@@ -1,3 +1,22 @@
 {
-  "urls": []
+  "urls": [
+    "https://huggingface.co/blog/3d-lora-finetuning",
+    "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "https://huggingface.co/blog/agentic-evals",
+    "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "https://huggingface.co/blog/harness-adapters-at-scale",
+    "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "https://huggingface.co/blog/inkling2mini",
+    "https://huggingface.co/blog/moe-expert-streaming",
+    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "https://huggingface.co/blog/openrouter",
+    "https://huggingface.co/blog/qvac/botpsy",
+    "https://huggingface.co/blog/rumble-2-flash",
+    "https://huggingface.co/blog/training-swarms",
+    "https://huggingface.co/blog/video-trainium3"
+  ]
 }
