@@ -4,39 +4,32 @@ _Automatisch kuratierte Auswahl aus 12 geprüften Neuerscheinungen._
 
 ---
 
-Hier ist die Auswahl der relevantesten technischen Entwicklungen aus den vorliegenden Meldungen:
+### [Connect Supabase, Box, Calendly, and more to Copilot](https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot)
+- **Quelle:** Use Case: copilot - GitHub Changelog
+- **Was es macht:** Ermöglicht die Anbindung von acht neuen Diensten an GitHub Copilot über offiziell verifizierte MCP-Server (Connectors) in einer Public Preview.
+- **Warum relevant:** Entwickler können Copilot nahtlos mit externen Datenquellen und Drittanbieter-Tools wie Supabase verbinden.
 
-### [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
-* **Quelle:** Hugging Face - Blog
-* **Was es macht:** Stellt ein Benchmark-Dashboard zur Leistungsmessung und -analyse von `llama.cpp` auf AMD Ryzen- und Radeon-Hardware vor.
-* **Warum relevant:** Entwickler erhalten vergleichbare Metriken zur Performance lokaler LLM-Inferenz auf AMD-CPUs und -GPUs.
+### [Gemini 4 Neon in GitHub Copilot](https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot)
+- **Quelle:** Use Case: copilot - GitHub Changelog
+- **Was es macht:** Macht das Modell Gemini 4 Neon in Copilot allgemein verfügbar, ausgelegt auf agentenbasiertes Coden, mehrschrittige Werkzeugnutzung und Wissensarbeit.
+- **Warum relevant:** Stellt Anwendern ein neues Modell speziell für komplexe Automatisierungs- und Programmieraufgaben zur Verfügung.
 
-### [Rumble-2-Flash: an open 0.5B speech model for 40+ languages](https://huggingface.co/blog/rumble-2-flash)
-* **Quelle:** Hugging Face - Blog
-* **Was es macht:** Veröffentlicht ein offenes Sprachmodell (Speech Model) mit 0,5 Milliarden Parametern, das über 40 Sprachen unterstützt.
-* **Warum relevant:** Bietet ein extrem kompaktes Modell für ressourcensparende Audio- und Sprachverarbeitung in multilingualen Anwendungen.
+### [OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available)
+- **Quelle:** Use Case: copilot - GitHub Changelog
+- **Was es macht:** Integriert OpenAIs Modelle GPT-6.2 Astra und GPT-6.2 Sol in GitHub Copilot für agentenbasiertes Coding und Code-Reviews mit gesteigerter Genauigkeit.
+- **Warum relevant:** Entwickler erhalten Zugriff auf neue Frontier-Modelle für automatisierte Code-Überprüfungen direkt in ihrer Entwicklungsumgebung.
 
-### [LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B](https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite)
-* **Quelle:** Hugging Face - Blog
-* **Was es macht:** Führt LLMON als LLM-native Auszeichnungssprache ein, die ab sofort in den Granite-Modellen 4.1 (3B und 8B) verfügbar ist.
-* **Warum relevant:** Entwickler können strukturierte Daten direkt über ein natives Markup-Format mit kompakten Granite-Modellen verarbeiten.
+### [GitHub Copilot Fusion updates: more availability, benchmarks, and models](https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models)
+- **Quelle:** Use Case: copilot - GitHub Changelog
+- **Was es macht:** Erweitert GitHub Copilot Fusion um zusätzliche Modelle, breitere Oberflächen-Verfügbarkeit und Benchmark-Resultate auf Terminal-Bench-Leaderboards.
+- **Warum relevant:** Bietet messbare Vergleichswerte für CLI- und Terminal-Aufgaben sowie mehr Modelloptionen im Programmieralltag.
 
-### [Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost](https://huggingface.co/blog/harness-adapters-at-scale)
-* **Quelle:** Hugging Face - Blog
-* **Was es macht:** Führt Adapter ein, mit denen beliebige Modelle an Test- und Evaluierungs-Harnesses angepasst werden können, um Kosten und Leistung zu optimieren.
-* **Warum relevant:** Ermöglicht eine effizientere Integration und Benchmarking von Modellen in bestehende Frameworks bei geringerem Ressourcenaufwand.
+### [A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.](https://huggingface.co/blog/phonon-tts)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Präsentiert Phonon TTS, ein neues Benchmark-führendes Sprachgenerierungsmodell (TTS) für die lokale Ausführung direkt auf Endgeräten.
+- **Warum relevant:** Ermöglicht Entwicklern den Einsatz von performanter Sprachsynthese ohne zwingende Cloud-Infrastruktur oder Latenzprobleme.
 
-### [The Definitive Fine-Tuning Guide for 3D Generation Models](https://huggingface.co/blog/3d-lora-finetuning)
-* **Quelle:** Hugging Face - Blog
-* **Was es macht:** Bietet einen technischen Leitfaden für das Fine-Tuning von generativen 3D-Modellen, unter anderem mittels LoRA-Techniken.
-* **Warum relevant:** Entwickler erhalten eine praktische Referenz, um 3D-Generierungsmodelle gezielt an eigene Datensätze anzupassen.
-
-### [BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](https://huggingface.co/blog/qvac/botpsy)
-* **Quelle:** Hugging Face - Blog
-* **Was es macht:** Präsentiert einen persönlichen Assistenten für lokale Endgeräte, der auf einem agentischen Sprachmodell mit unter einer Milliarde Parametern basiert.
-* **Warum relevant:** Zeigt praktische Möglichkeiten auf, funktionale agentische KI direkt und ressourcenschonend auf Edge-Hardware auszuführen.
-
-### [Hugging Face and OpenRouter join forces to make open-weight models easy to run](https://huggingface.co/blog/openrouter)
-* **Quelle:** Hugging Face - Blog
-* **Was es macht:** Beschreibt eine Kooperation zwischen Hugging Face und OpenRouter, um die Bereitstellung und Ausführung von Modellen mit offenen Gewichten zu vereinfachen.
-* **Warum relevant:** Erleichtert Entwicklern den schnellen Zugriff auf Inferenz-Infrastruktur für Open-Weight-Modelle.
+### [Transformers Model Integration Contracts](https://huggingface.co/blog/transformers-mic)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Definiert formale Integrationsvereinbarungen und Standards für das Einbinden von Modellarchitekturen in das Hugging Face Transformers-Ökosystem.
+- **Warum relevant:** Schafft verlässliche Spezifikationen und Schnittstellen für Open-Source-Maintainer, die eigene Modelle im Framework veröffentlichen wollen.
