@@ -22,7 +22,7 @@ KEYWORDS = [
 MAX_ITEMS_PER_RUN = 12  # Begrenzt die Prompt-Größe und schont das Free Tier
 SEEN_FILE = Path("data/seen_items.json")
 OUTPUT_FILE = Path("output/latest_digest.md")
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.8-flash"
 
 
 def load_seen_urls() -> set[str]:
