@@ -1,40 +1,30 @@
 # KI & Open-Source Radar – 2026-11-28
 
-_Automatisch kuratierte Auswahl aus 10 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 6 geprüften Neuerscheinungen._
 
 ---
 
-### [Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms](https://huggingface.co/blog/anydecisionmodel)
+### [Welcome Beam: a 501B open model you can own, customize, and scale](https://huggingface.co/blog/reflection-beam)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt AnySpeechRecognizer und AnyDecisionModel als offene Modelle für Spracherkennung und Entscheidungsfindung auf Apple-Plattformen vor.
-- **Warum relevant:** Erleichtert Entwicklern die direkte Integration spezialisierter Open-Source-Modelle in Anwendungen für das Apple-Ökosystem.
+- **Was es macht:** Stellt Beam vor, ein offenes Modell mit 501 Milliarden Parametern, das für die eigene Bereitstellung, Anpassung und Skalierung ausgelegt ist.
+- **Warum relevant:** Ermöglicht Entwicklern und Organisationen die Nutzung und Modifikation eines extrem großen Open-Source-Modells unter vollständiger eigener Kontrolle.
 
-### [Build specialized multimodal models with LFM3](https://huggingface.co/blog/LiquidAI/lfm3)
+### [Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta](https://huggingface.co/blog/meta-muse-spark-open)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt den Aufbau spezialisierter multimodaler Modelle auf Basis der LFM3-Architektur von Liquid AI.
-- **Warum relevant:** Bietet ML-Praktikern Orientierung beim Entwickeln und Anpassen multimodaler KI-Modelle.
+- **Was es macht:** Veröffentlicht Metas Muse Spark Open, ein multimodales Mixture-of-Experts-Modell mit offenen Gewichten.
+- **Warum relevant:** Gibt Entwicklern Zugriff auf eine moderne multimodale MoE-Architektur für eigene Anwendungen und Forschungszwecke.
 
-### [Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox](https://huggingface.co/blog/microsoft/thinkingbox-training)
+### [Run fast, private agents on-device with LFM2.5-24B-A2B](https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt das Post-Training von Software-Agenten mittels ThinkingBox, indem Bewertungen von Datenbankabfragen als Belohnungen für Reinforcement Learning genutzt werden.
-- **Warum relevant:** Bietet Entwicklern praxisnahe Methoden, um KI-Agenten über gezielte Reward-Mechanismen für spezialisierte Aufgaben zu trainieren.
+- **Was es macht:** Ermöglicht mit dem 24B-Modell LFM2.5-24B-A2B von LiquidAI die Ausführung von schnellen und privaten Agenten direkt auf lokalen Endgeräten.
+- **Warum relevant:** Bietet Entwicklern eine Lösung, um KI-Agenten ohne Cloud-Abhängigkeit und unter Wahrung des Datenschutzes on-device zu betreiben.
 
-### [TorchNeuron: running HF models on AWS Trainium is easier than ever](https://huggingface.co/blog/hf-torchneuron)
+### [Apertus 1.5 Release Notes](https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Erleichtert und optimiert die Bereitstellung sowie Ausführung von Hugging-Face-Modellen auf AWS-Trainium-Beschleunigern über TorchNeuron.
-- **Warum relevant:** Hilft Entwicklern und ML-Teams bei der Migration und Skalierung von Transformer-Workloads auf AWS-Hardware.
+- **Was es macht:** Fasst die technischen Änderungen, Verbesserungen und Updates des Apertus 1.5 Releases von Swiss AI zusammen.
+- **Warum relevant:** Informiert Anwender und Entwickler über den aktuellen Entwicklungsstand und neue Funktionen des Projekts.
 
-### [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot)
-- **Quelle:** Use Case: copilot - GitHub Changelog
-- **Was es macht:** Führt mit MAI Code 2 und MAI Code 2 Flash die nächste Generation von Microsofts KI-Coding-Modellen in GitHub Copilot ein.
-- **Warum relevant:** Bietet Entwicklern aktualisierte Modellvarianten für Code-Vervollständigung und -Generierung direkt im Workflow.
-
-### [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more)
-- **Quelle:** Use Case: copilot - GitHub Changelog
-- **Was es macht:** Erweitert automatische Code-Reviews in GitHub Copilot um Erkennung von Secrets und passt die Review-Tiefe adaptiv an den jeweiligen Pull Request an.
-- **Warum relevant:** Beschleunigt Review-Zyklen bei Routine-Änderungen und erhöht gleichzeitig die Sicherheit durch frühzeitiges Abfangen sensibler Daten.
-
-### [GitHub Copilot in JetBrains, Ignite releases](https://github.blog/changelog/2026-11-17-github-copilot-in-jetbrains-ignite-releases)
-- **Quelle:** Use Case: copilot - GitHub Changelog
-- **Was es macht:** Ergänzt das JetBrains-Plugin um Remote-Zugriff, lokale Spracheingabe (on-device voice dictation), historische Diffs und Shortcuts zur Kontextnutzung.
-- **Warum relevant:** Erweitert den Funktionsumfang und die Steuerung von Copilot innerhalb von JetBrains-IDEs für schnellere Entwicklungsabläufe.
+### [The Agent Said It Was Done. The Database Disagreed.](https://huggingface.co/blog/microsoft/thinkingbox)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Thematisiert Diskrepanzen zwischen den Erfolgsmeldungen autonomer Agenten und dem tatsächlichen Zustand der angebundenen Datenbank im Rahmen von Microsofts Thinkingbox.
+- **Warum relevant:** Beleuchtet entscheidende Herausforderungen bei der Validierung und Zuverlässigkeit von datenbankgestützten Agenten-Systemen.
