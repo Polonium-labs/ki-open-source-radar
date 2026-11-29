@@ -1,30 +1,35 @@
-# KI & Open-Source Radar – 2026-11-28
+# KI & Open-Source Radar – 2026-11-29
 
 _Automatisch kuratierte Auswahl aus 6 geprüften Neuerscheinungen._
 
 ---
 
-### [Welcome Beam: a 501B open model you can own, customize, and scale](https://huggingface.co/blog/reflection-beam)
+### [AutoSynthData: Generating Training Data for Enterprise Agents](https://huggingface.co/blog/ServiceNow-AI/autosynthdata)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt Beam vor, ein offenes Modell mit 501 Milliarden Parametern, das für die eigene Bereitstellung, Anpassung und Skalierung ausgelegt ist.
-- **Warum relevant:** Ermöglicht Entwicklern und Organisationen die Nutzung und Modifikation eines extrem großen Open-Source-Modells unter vollständiger eigener Kontrolle.
+- **Was es macht:** Stellt Ansätze zur Generierung synthetischer Trainingsdaten für Enterprise-Agenten vor.
+- **Warum relevant:** Erleichtert Entwicklern das Training spezialisierter Agenten in Unternehmensumgebungen, in denen reale Trainingsdaten oft rar oder sensibel sind.
 
-### [Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta](https://huggingface.co/blog/meta-muse-spark-open)
+### [Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents](https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Veröffentlicht Metas Muse Spark Open, ein multimodales Mixture-of-Experts-Modell mit offenen Gewichten.
-- **Warum relevant:** Gibt Entwicklern Zugriff auf eine moderne multimodale MoE-Architektur für eigene Anwendungen und Forschungszwecke.
+- **Was es macht:** Beschreibt eine quellenbewusste Verifikationsmethode für MCP-Agenten (Model Context Protocol), um die Validität von Fakten mitsamt ihren Quellen abzusichern.
+- **Warum relevant:** Erhöht die Nachvollziehbarkeit und Verlässlichkeit von Agentenausgaben bei der Nutzung externer Werkzeuge und Quellen.
 
-### [Run fast, private agents on-device with LFM2.5-24B-A2B](https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b)
+### [Holo4: powering generalist computer-use agents](https://huggingface.co/blog/Hcompany/holo4)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Ermöglicht mit dem 24B-Modell LFM2.5-24B-A2B von LiquidAI die Ausführung von schnellen und privaten Agenten direkt auf lokalen Endgeräten.
-- **Warum relevant:** Bietet Entwicklern eine Lösung, um KI-Agenten ohne Cloud-Abhängigkeit und unter Wahrung des Datenschutzes on-device zu betreiben.
+- **Was es macht:** Präsentiert Holo4 als Basis für generalistische KI-Agenten, die Computer- und Desktop-Schnittstellen eigenständig bedienen.
+- **Warum relevant:** Wichtig für Entwickler, die Automatisierungen direkt über Benutzeroberflächen statt über dedizierte APIs realisieren möchten.
 
-### [Apertus 1.5 Release Notes](https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes)
+### [How UK AISI and EvalEval Are Making Benchmark Results Reproducible](https://huggingface.co/blog/evaleval-aisi)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Fasst die technischen Änderungen, Verbesserungen und Updates des Apertus 1.5 Releases von Swiss AI zusammen.
-- **Warum relevant:** Informiert Anwender und Entwickler über den aktuellen Entwicklungsstand und neue Funktionen des Projekts.
+- **Was es macht:** Thematisiert die Zusammenarbeit des UK AISI mit EvalEval zur Erzielung konsistenter und reproduzierbarer Benchmark-Ergebnisse bei KI-Modellen.
+- **Warum relevant:** Unterstützt Evaluatoren und Entwickler dabei, Leistungsvergleiche von Modellen methodisch sauber und wiederholbar durchzuführen.
 
-### [The Agent Said It Was Done. The Database Disagreed.](https://huggingface.co/blog/microsoft/thinkingbox)
+### [Your Agent Aced the Task. Will It Do It Again?](https://huggingface.co/blog/ibm-research/altk-evolve-consistency)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Thematisiert Diskrepanzen zwischen den Erfolgsmeldungen autonomer Agenten und dem tatsächlichen Zustand der angebundenen Datenbank im Rahmen von Microsofts Thinkingbox.
-- **Warum relevant:** Beleuchtet entscheidende Herausforderungen bei der Validierung und Zuverlässigkeit von datenbankgestützten Agenten-Systemen.
+- **Was es macht:** Behandelt Methoden zur Messung und Sicherstellung der Ausführungskonsistenz von Aufgaben bei KI-Agenten.
+- **Warum relevant:** Hilft Anwendern festzustellen, ob ein Agent im Produktiveinsatz Aufgaben wiederholt zuverlässig löst oder zufälligen Erfolgsschwankungen unterliegt.
+
+### [Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps](https://huggingface.co/blog/grpo-with-trl-ifstruct)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Demonstriert das Fine-Tuning eines kompakten 350M-Parameters-Modells zur Erzeugung strukturierter Ausgaben mittels 100 Schritten von Group Relative Policy Optimization (GRPO).
+- **Warum relevant:** Zeigt einen ressourcenschonenden Weg auf, kleine Sprachmodelle mit minimalem Trainingsaufwand auf strikte strukturierte Formate auszurichten.
