@@ -1,35 +1,40 @@
-# KI & Open-Source Radar – 2026-11-29
+# KI & Open-Source Radar – 2026-12-04
 
-_Automatisch kuratierte Auswahl aus 6 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 12 geprüften Neuerscheinungen._
 
 ---
 
-### [AutoSynthData: Generating Training Data for Enterprise Agents](https://huggingface.co/blog/ServiceNow-AI/autosynthdata)
+### [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt Ansätze zur Generierung synthetischer Trainingsdaten für Enterprise-Agenten vor.
-- **Warum relevant:** Erleichtert Entwicklern das Training spezialisierter Agenten in Unternehmensumgebungen, in denen reale Trainingsdaten oft rar oder sensibel sind.
+- **Was es macht:** Stellt ein kompaktes Physical-AI-Modell für Robotikanwendungen vor, das speziell für den Betrieb direkt auf Edge-Geräten konzipiert wurde.
+- **Warum relevant:** Ermöglicht den ressourcenschonenden Einsatz intelligenter Steuerungsmodelle auf Hardware mit limitierter Rechenleistung.
 
-### [Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents](https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source)
+### [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt eine quellenbewusste Verifikationsmethode für MCP-Agenten (Model Context Protocol), um die Validität von Fakten mitsamt ihren Quellen abzusichern.
-- **Warum relevant:** Erhöht die Nachvollziehbarkeit und Verlässlichkeit von Agentenausgaben bei der Nutzung externer Werkzeuge und Quellen.
+- **Was es macht:** Erweitert ein offenes Vision-Language-Modell um Fähigkeiten zur räumlichen 3D-Erkennung und zum Grounding von Objekten.
+- **Warum relevant:** Liefert Entwicklern und Forschern ein offenes multimodales Fundament für Aufgaben, die ein präzises räumliches Szenenverständnis verlangen.
 
-### [Holo4: powering generalist computer-use agents](https://huggingface.co/blog/Hcompany/holo4)
+### [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Präsentiert Holo4 als Basis für generalistische KI-Agenten, die Computer- und Desktop-Schnittstellen eigenständig bedienen.
-- **Warum relevant:** Wichtig für Entwickler, die Automatisierungen direkt über Benutzeroberflächen statt über dedizierte APIs realisieren möchten.
+- **Was es macht:** Bietet kompakte Vision-Language-Modelle, die Dokumente durchgängig analysieren und in strukturierte Formate überführen.
+- **Warum relevant:** Reduziert den Rechenaufwand in Dokumenten-Pipelines, da keine schwerfälligen Allround-Modelle für Textextraktion und Layoutanalyse nötig sind.
 
-### [How UK AISI and EvalEval Are Making Benchmark Results Reproducible](https://huggingface.co/blog/evaleval-aisi)
+### [Give Your Coding Agents a Memory You Own](https://huggingface.co/blog/funes)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Thematisiert die Zusammenarbeit des UK AISI mit EvalEval zur Erzielung konsistenter und reproduzierbarer Benchmark-Ergebnisse bei KI-Modellen.
-- **Warum relevant:** Unterstützt Evaluatoren und Entwickler dabei, Leistungsvergleiche von Modellen methodisch sauber und wiederholbar durchzuführen.
+- **Was es macht:** Beschreibt Architektur und Einsatz eines eigenen, kontrollierbaren Speichersystems für KI-Coding-Agenten.
+- **Warum relevant:** Erlaubt Entwicklern, den Zustand und Kontext von Software-Agenten dauerhaft zu sichern, ohne die Datenhoheit abzugeben.
 
-### [Your Agent Aced the Task. Will It Do It Again?](https://huggingface.co/blog/ibm-research/altk-evolve-consistency)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Behandelt Methoden zur Messung und Sicherstellung der Ausführungskonsistenz von Aufgaben bei KI-Agenten.
-- **Warum relevant:** Hilft Anwendern festzustellen, ob ein Agent im Produktiveinsatz Aufgaben wiederholt zuverlässig löst oder zufälligen Erfolgsschwankungen unterliegt.
+### [GitHub Copilot server-to-server authentication is now generally available](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Ermöglicht Backend-Diensten und mit dem Copilot SDK gebauten Agenten die Authentifizierung über kurzlebige Server-zu-Server-Tokens.
+- **Warum relevant:** Erleichtert die sichere und automatisierte Integration von Copilot-Funktionen in eigene Microservices und CI/CD-Prozesse.
 
-### [Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps](https://huggingface.co/blog/grpo-with-trl-ifstruct)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Demonstriert das Fine-Tuning eines kompakten 350M-Parameters-Modells zur Erzeugung strukturierter Ausgaben mittels 100 Schritten von Group Relative Policy Optimization (GRPO).
-- **Warum relevant:** Zeigt einen ressourcenschonenden Weg auf, kleine Sprachmodelle mit minimalem Trainingsaufwand auf strikte strukturierte Formate auszurichten.
+### [Connect Azure DevOps, Trello, Cypress, and more to Copilot](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Integriert 17 neue Drittanbieterdienste in GitHub Copilot auf Basis von GitHub-verifizierten MCP-Servern (Model Context Protocol).
+- **Warum relevant:** Entwickler können Arbeitskontexte aus Testframeworks und Projektmanagementtools direkt in ihren Copilot-Workflow einspeisen.
+
+### [CodeQL 2.27.5/6 improves precision and updates bundled JDK](https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Verbessert die Analysepräzision der statischen Code-Scanning-Engine und aktualisiert das mitgelieferte Java Development Kit.
+- **Warum relevant:** Führt zu zuverlässigeren Sicherheitsanalysen mit weniger False Positives bei der Erkennung von Sicherheitslücken im Code.
