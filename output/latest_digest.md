@@ -1,40 +1,35 @@
-# KI & Open-Source Radar – 2026-12-04
+# KI & Open-Source Radar – 2026-12-05
 
-_Automatisch kuratierte Auswahl aus 12 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 11 geprüften Neuerscheinungen._
 
 ---
 
-### [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+### [Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI](https://huggingface.co/blog/webgpu-kernels)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt ein kompaktes Physical-AI-Modell für Robotikanwendungen vor, das speziell für den Betrieb direkt auf Edge-Geräten konzipiert wurde.
-- **Warum relevant:** Ermöglicht den ressourcenschonenden Einsatz intelligenter Steuerungsmodelle auf Hardware mit limitierter Rechenleistung.
+- **Was es macht:** Stellt eine Sammlung von über 200 optimierten WebGPU-Kernels bereit, die speziell für die Ausführung lokaler KI-Modelle konzipiert sind.
+- **Warum relevant:** Ermöglicht Entwicklern den performanten Einsatz von KI-Inferenz direkt im Browser und auf lokalen Endgeräten über WebGPU.
 
-### [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
+### [Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers](https://huggingface.co/blog/train-multi-vector-encoder)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Erweitert ein offenes Vision-Language-Modell um Fähigkeiten zur räumlichen 3D-Erkennung und zum Grounding von Objekten.
-- **Warum relevant:** Liefert Entwicklern und Forschern ein offenes multimodales Fundament für Aufgaben, die ein präzises räumliches Szenenverständnis verlangen.
+- **Was es macht:** Behandelt Methoden und Best Practices für das Training sowie Finetuning von Multi-Vektor-Embedding-Modellen über die Bibliothek Sentence Transformers.
+- **Warum relevant:** Erlaubt Entwicklern die gezielte Optimierung von Einbettungsmodellen für fortschrittliche Retrieval- und RAG-Architekturen.
 
-### [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+### [Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original](https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Bietet kompakte Vision-Language-Modelle, die Dokumente durchgängig analysieren und in strukturierte Formate überführen.
-- **Warum relevant:** Reduziert den Rechenaufwand in Dokumenten-Pipelines, da keine schwerfälligen Allround-Modelle für Textextraktion und Layoutanalyse nötig sind.
+- **Was es macht:** Beschreibt die Technik „Quantization-Aware Healing“, mit der komprimierte 4-Bit-Modelle trainiert werden, die die Genauigkeit ihrer unkomprimierten Originale übertreffen.
+- **Warum relevant:** Hilft KI-Praktikern dabei, Modellgrößen und Inferenzkosten drastisch zu reduzieren, ohne Performanceverluste hinnehmen zu müssen.
 
-### [Give Your Coding Agents a Memory You Own](https://huggingface.co/blog/funes)
+### [Granite 4.2 LLMs: How They're Built](https://huggingface.co/blog/ibm-granite/granite-4-2)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt Architektur und Einsatz eines eigenen, kontrollierbaren Speichersystems für KI-Coding-Agenten.
-- **Warum relevant:** Erlaubt Entwicklern, den Zustand und Kontext von Software-Agenten dauerhaft zu sichern, ohne die Datenhoheit abzugeben.
+- **Was es macht:** Dokumentiert den Entwicklungsprozess, das Trainingsverfahren und die Architektur der Sprachmodell-Reihe Granite 4.2.
+- **Warum relevant:** Liefert Entwicklern und ML-Engineers transparente Einblicke in den Bau und das Training moderner Open-Weights-Modelle.
 
-### [GitHub Copilot server-to-server authentication is now generally available](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/)
+### [BenchMIRT: What are LLM benchmarks actually measuring?](https://huggingface.co/blog/allenai/benchmirt)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Untersucht mithilfe des BenchMIRT-Frameworks, was gängige Evaluierungsmetriken und Benchmarks für Sprachmodelle tatsächlich messen.
+- **Warum relevant:** Bietet fundierte Erkenntnisse, um Benchmark-Werte kritischer einzuordnen und Verzerrungen bei der Modellbewertung zu minimieren.
+
+### [Repository code coverage view is now in public preview](https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Ermöglicht Backend-Diensten und mit dem Copilot SDK gebauten Agenten die Authentifizierung über kurzlebige Server-zu-Server-Tokens.
-- **Warum relevant:** Erleichtert die sichere und automatisierte Integration von Copilot-Funktionen in eigene Microservices und CI/CD-Prozesse.
-
-### [Connect Azure DevOps, Trello, Cypress, and more to Copilot](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Integriert 17 neue Drittanbieterdienste in GitHub Copilot auf Basis von GitHub-verifizierten MCP-Servern (Model Context Protocol).
-- **Warum relevant:** Entwickler können Arbeitskontexte aus Testframeworks und Projektmanagementtools direkt in ihren Copilot-Workflow einspeisen.
-
-### [CodeQL 2.27.5/6 improves precision and updates bundled JDK](https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Verbessert die Analysepräzision der statischen Code-Scanning-Engine und aktualisiert das mitgelieferte Java Development Kit.
-- **Warum relevant:** Führt zu zuverlässigeren Sicherheitsanalysen mit weniger False Positives bei der Erkennung von Sicherheitslücken im Code.
+- **Was es macht:** Integriert eine native Übersicht für Testabdeckung direkt in den Code-Quality-Bereich von GitHub-Repositories.
+- **Warum relevant:** Entwickler können den Anteil des von Tests ausgeführten Codes direkt auf der Plattform einsehen, ohne zusätzliche externe Dashboards aufrufen zu müssen.
