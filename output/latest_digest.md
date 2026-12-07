@@ -1,35 +1,35 @@
-# KI & Open-Source Radar – 2026-12-06
+# KI & Open-Source Radar – 2026-12-07
 
 _Automatisch kuratierte Auswahl aus 6 geprüften Neuerscheinungen._
 
 ---
 
-### [Measuring benchmark optimization in speech recognition](https://huggingface.co/blog/asr-benchmark-optimization)
+### [Meta is back with Muse Glimmer: local, agentic, multimodal, and open source](https://huggingface.co/blog/muse-glimmer)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Der Artikel befasst sich mit der Messung und Analyse von Benchmark-Optimierungen im Bereich der automatischen Spracherkennung (ASR).
-- **Warum relevant:** Hilft Entwicklern zu bewerten, wie aussagekräftig standardisierte ASR-Metriken im Vergleich zur realen Modellleistung sind.
+- **Was es macht:** Stellt mit Muse Glimmer ein lokales, multimodales und agentenbasiertes Open-Source-Modell von Meta vor.
+- **Warum relevant:** Entwickler erhalten Zugriff auf ein offenes multimodales Modell, das agentische Workflows direkt lokal ausführen kann.
 
-### [How Much Memory Does Your Agent Actually Need?](https://huggingface.co/blog/ibm-research/altk-evolve-hmm)
+### [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Untersucht in Kooperation mit IBM Research den tatsächlichen Speicherbedarf von KI-Agenten während der Ausführung.
-- **Warum relevant:** Liefert Entwicklern Anhaltspunkte für das Ressourcen-Sizing und die Optimierung der Speichernutzung beim Betrieb autonomer Agenten.
+- **Was es macht:** Rekonstruiert die technische Zeitleiste und Details einer Sicherheitsintrusion durch KI-Agenten in einem Frontier Lab.
+- **Warum relevant:** Bietet KI-Sicherheitsexperten und Entwicklern eine Analyse realer bzw. hypothetischer Risiken und Angriffsvektoren agentischer Systeme.
 
-### [Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers](https://huggingface.co/blog/multi-vector-encoder)
+### [Newer Models, Same Advantage](https://huggingface.co/blog/Dharma-AI/newer-models-same-advantages)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Behandelt die Integration und Implementierung von Multi-Vector- bzw. Late-Interaction-Embedding-Modellen über die Sentence-Transformers-Bibliothek.
-- **Warum relevant:** Erlaubt den Einsatz präziserer Retrieval-Architekturen zur Steigerung der Treffergenauigkeit in modernen RAG- und Suchsystemen.
+- **Was es macht:** Untersucht die Performance und Vorteile neuerer Modellgenerationen im praktischen Vergleich.
+- **Warum relevant:** Hilft KI-Anwendern einzuschätzen, wie sich Modellaktualisierungen auf bestehende Implementierungen und Benchmarks auswirken.
 
-### [State of Open Models: Summer 2026 Observations](https://huggingface.co/blog/state-of-open-models-summer-2026)
+### [Model Routing Is Simple. Until It Isn’t.](https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Fasst Beobachtungen, Trends und den aktuellen Entwicklungsstand im Bereich offener KI-Modelle zusammen.
-- **Warum relevant:** Bietet Orientierung über architektonische Verschiebungen und Fortschritte im Open-Source-Modell-Ökosystem.
+- **Was es macht:** Beleuchtet von IBM Research analysierte technische Hürden und Komplexitäten beim dynamischen Routing zwischen mehreren KI-Modellen.
+- **Warum relevant:** Wichtig für Entwickler, die Multi-Modell-Architekturen bauen und Kosten sowie Latenz durch Routing optimieren wollen.
 
-### [Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets](https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop)
+### [Native-speed vLLM transformers modeling backend](https://huggingface.co/blog/native-speed-vllm-transformers-backend)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt eine durchgängige Pipeline zur Datenaufzeichnung, Modellschulung und Bereitstellung mittels Strands Agents, LeRobot und Hugging Face Storage Buckets.
-- **Warum relevant:** Vereinfacht den praktischen End-to-End-Workflow für Entwickler, die robotische Modelle und agentenbasierte Systeme trainieren.
+- **Was es macht:** Dokumentiert ein Modellierungs-Backend für Hugging Face Transformers auf vLLM, das Inferenz mit nativer Ausführungsgeschwindigkeit ermöglicht.
+- **Warum relevant:** Ermöglicht Entwicklern maximale Durchsatzraten und Geschwindigkeitsgewinne beim Hosting und Serving von Open-Source-Modellen.
 
-### [Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS](https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents)
+### [Hugging Face Models on Foundry Managed Compute](https://huggingface.co/blog/microsoft/foundry-managed-compute)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Erläutert die Erstellung mehrsprachiger Voice-Agenten mit geringer Latenz auf Basis offener Gewichte und NVIDIA Magpie TTS.
-- **Warum relevant:** Gibt Entwicklern die vollständige Kontrolle über die Bereitstellung hochperformanter, lokaler oder cloudbasierter Sprachausgabe-Pipelines.
+- **Was es macht:** Zeigt die Integration und das Hosting von Hugging-Face-Modellen auf der verwalteten Compute-Infrastruktur von Microsoft Foundry.
+- **Warum relevant:** Erleichtert Entwicklern das Ausrollen und Verwalten von KI-Modellen ohne eigene Serverinfrastruktur konfigurieren zu müssen.
