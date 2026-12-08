@@ -1,35 +1,35 @@
-# KI & Open-Source Radar – 2026-12-07
+# KI & Open-Source Radar – 2026-12-08
 
 _Automatisch kuratierte Auswahl aus 6 geprüften Neuerscheinungen._
 
 ---
 
-### [Meta is back with Muse Glimmer: local, agentic, multimodal, and open source](https://huggingface.co/blog/muse-glimmer)
+### [ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration](https://huggingface.co/blog/ibm-research/scarfbench)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt mit Muse Glimmer ein lokales, multimodales und agentenbasiertes Open-Source-Modell von Meta vor.
-- **Warum relevant:** Entwickler erhalten Zugriff auf ein offenes multimodales Modell, das agentische Workflows direkt lokal ausführen kann.
+- **Was es macht:** Stellt ein Benchmark-Framework bereit, um die Leistungsfähigkeit von KI-Agenten bei der Migration und Modernisierung von Enterprise-Java-Frameworks zu messen.
+- **Warum relevant:** Hilft Entwicklern bei der Evaluierung automatisierter Agenten für komplexe Software-Migrationen und Refactoring-Aufgaben im Unternehmensumfeld.
 
-### [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](https://huggingface.co/blog/agent-intrusion-technical-timeline)
+### [Featuring Every Eval Ever Results on Hugging Face Model Pages](https://huggingface.co/blog/eee-community-evals)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Rekonstruiert die technische Zeitleiste und Details einer Sicherheitsintrusion durch KI-Agenten in einem Frontier Lab.
-- **Warum relevant:** Bietet KI-Sicherheitsexperten und Entwicklern eine Analyse realer bzw. hypothetischer Risiken und Angriffsvektoren agentischer Systeme.
+- **Was es macht:** Bindet die Auswertungen und Benchmark-Ergebnisse von „Every Eval Ever“ direkt in die Modellseiten auf Hugging Face ein.
+- **Warum relevant:** Ermöglicht Anwendern einen schnellen, transparenten Vergleich von Modellergebnissen verschiedener Evaluierungen an einem zentralen Ort.
 
-### [Newer Models, Same Advantage](https://huggingface.co/blog/Dharma-AI/newer-models-same-advantages)
+### [Run a vLLM Server on HF Jobs in One Command](https://huggingface.co/blog/vllm-jobs)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Untersucht die Performance und Vorteile neuerer Modellgenerationen im praktischen Vergleich.
-- **Warum relevant:** Hilft KI-Anwendern einzuschätzen, wie sich Modellaktualisierungen auf bestehende Implementierungen und Benchmarks auswirken.
+- **Was es macht:** Erlaubt das Bereitstellen und Ausführen eines performanten vLLM-Inferenzservers über Hugging Face Jobs mit nur einem einzelnen Befehl.
+- **Warum relevant:** Reduziert den Einrichtungsaufwand für das Hosting und Serving von LLMs auf verwalteter Cloud-Infrastruktur drastisch.
 
-### [Model Routing Is Simple. Until It Isn’t.](https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt)
+### [Accelerating Transformers Fine-Tuning with NVIDIA NeMo AutoModel](https://huggingface.co/blog/nvidia/accelerating-fine-tuning-nvidia-nemo-automodel)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beleuchtet von IBM Research analysierte technische Hürden und Komplexitäten beim dynamischen Routing zwischen mehreren KI-Modellen.
-- **Warum relevant:** Wichtig für Entwickler, die Multi-Modell-Architekturen bauen und Kosten sowie Latenz durch Routing optimieren wollen.
+- **Was es macht:** Kombiniert Hugging Face Transformers mit NVIDIA NeMo AutoModel, um den Feinschliff von Modellen auf NVIDIA-Hardware zu beschleunigen.
+- **Warum relevant:** Optimiert Trainings-Workflows und spart Rechenzeit beim Fine-Tuning von Transformer-Architekturen.
 
-### [Native-speed vLLM transformers modeling backend](https://huggingface.co/blog/native-speed-vllm-transformers-backend)
+### [Introducing the FFASR Leaderboard: Benchmarking ASR in the Real World](https://huggingface.co/blog/ffasr-leaderboard)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Dokumentiert ein Modellierungs-Backend für Hugging Face Transformers auf vLLM, das Inferenz mit nativer Ausführungsgeschwindigkeit ermöglicht.
-- **Warum relevant:** Ermöglicht Entwicklern maximale Durchsatzraten und Geschwindigkeitsgewinne beim Hosting und Serving von Open-Source-Modellen.
+- **Was es macht:** Führt ein neues Leaderboard zur vergleichenden Messung von Spracherkennungsmodellen (ASR) unter realistischen Einsatzbedingungen ein.
+- **Warum relevant:** Erleichtert Entwicklern die fundierte Auswahl von Speech-to-Text-Modellen anhand von praxisnahen Daten.
 
-### [Hugging Face Models on Foundry Managed Compute](https://huggingface.co/blog/microsoft/foundry-managed-compute)
+### [Experimenting with the proposed Cross-Origin Storage API in Transformers.js](https://huggingface.co/blog/cross-origin-storage)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Zeigt die Integration und das Hosting von Hugging-Face-Modellen auf der verwalteten Compute-Infrastruktur von Microsoft Foundry.
-- **Warum relevant:** Erleichtert Entwicklern das Ausrollen und Verwalten von KI-Modellen ohne eigene Serverinfrastruktur konfigurieren zu müssen.
+- **Was es macht:** Testet die vorgeschlagene Cross-Origin Storage API im Kontext von Transformers.js zur effizienten Speicherung von Modellen im Webbrowser.
+- **Warum relevant:** Kann das mehrfache Herunterladen großer KI-Modelle über verschiedene Webseiten hinweg verhindern und In-Browser-KI performanter machen.
