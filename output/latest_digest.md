@@ -1,35 +1,35 @@
-# KI & Open-Source Radar – 2026-12-08
+# KI & Open-Source Radar – 2026-12-09
 
-_Automatisch kuratierte Auswahl aus 6 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 12 geprüften Neuerscheinungen._
 
 ---
 
-### [ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration](https://huggingface.co/blog/ibm-research/scarfbench)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt ein Benchmark-Framework bereit, um die Leistungsfähigkeit von KI-Agenten bei der Migration und Modernisierung von Enterprise-Java-Frameworks zu messen.
-- **Warum relevant:** Hilft Entwicklern bei der Evaluierung automatisierter Agenten für komplexe Software-Migrationen und Refactoring-Aufgaben im Unternehmensumfeld.
+### [Secret scanning for GitHub Actions workflow logs is generally available](https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Das Secret Scanning für Workflow-Logs in GitHub Actions ist nun allgemein verfügbar und markiert unterstützte Zugangsdaten, die in Protokollen offengelegt werden, zusätzlich zur automatischen Maskierung.
+- **Warum relevant:** Schützt CI/CD-Pipelines vor unbemerkt geleakten Tokens und API-Schlüsseln in Build-Logs.
 
-### [Featuring Every Eval Ever Results on Hugging Face Model Pages](https://huggingface.co/blog/eee-community-evals)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Bindet die Auswertungen und Benchmark-Ergebnisse von „Every Eval Ever“ direkt in die Modellseiten auf Hugging Face ein.
-- **Warum relevant:** Ermöglicht Anwendern einen schnellen, transparenten Vergleich von Modellergebnissen verschiedener Evaluierungen an einem zentralen Ort.
+### [Manage custom pattern dry runs via REST API](https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Ermöglicht das Starten, Überwachen und Abbrechen von Testläufen (Dry Runs) für benutzerdefinierte Secret-Scanning-Muster über die REST-API.
+- **Warum relevant:** Erleichtert Entwicklern die automatisierte Validierung und Skalierung eigener Sicherheitsmuster in DevSecOps-Workflows.
 
-### [Run a vLLM Server on HF Jobs in One Command](https://huggingface.co/blog/vllm-jobs)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Erlaubt das Bereitstellen und Ausführen eines performanten vLLM-Inferenzservers über Hugging Face Jobs mit nur einem einzelnen Befehl.
-- **Warum relevant:** Reduziert den Einrichtungsaufwand für das Hosting und Serving von LLMs auf verwalteter Cloud-Infrastruktur drastisch.
+### [Dependabot alerts now pause on inactive repositories](https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Pausiert Dependabot-Benachrichtigungen für Repositories ohne Aktivität im vergangenen Jahr und archiviert bestehende Alerts mit der Option auf Wiederherstellung.
+- **Warum relevant:** Reduziert Benachrichtigungs-Rauschen für Maintainer und Organisationen mit vielen ungenutzten Archiv-Projekten.
 
-### [Accelerating Transformers Fine-Tuning with NVIDIA NeMo AutoModel](https://huggingface.co/blog/nvidia/accelerating-fine-tuning-nvidia-nemo-automodel)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Kombiniert Hugging Face Transformers mit NVIDIA NeMo AutoModel, um den Feinschliff von Modellen auf NVIDIA-Hardware zu beschleunigen.
-- **Warum relevant:** Optimiert Trainings-Workflows und spart Rechenzeit beim Fine-Tuning von Transformer-Architekturen.
+### [GitHub Copilot in Visual Studio — November update](https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Bringt mehr Kontrolle über Kontext, Berechtigungen und Tools für GitHub Copilot innerhalb der Visual Studio-Entwicklungsumgebung.
+- **Warum relevant:** Entwickler können den KI-Assistenten feiner auf die eigene Codebasis und bestehende Berechtigungsrichtlinien abstimmen.
 
-### [Introducing the FFASR Leaderboard: Benchmarking ASR in the Real World](https://huggingface.co/blog/ffasr-leaderboard)
+### [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Führt ein neues Leaderboard zur vergleichenden Messung von Spracherkennungsmodellen (ASR) unter realistischen Einsatzbedingungen ein.
-- **Warum relevant:** Erleichtert Entwicklern die fundierte Auswahl von Speech-to-Text-Modellen anhand von praxisnahen Daten.
+- **Was es macht:** Führt das Tool `recall-eval` ein, mit dem überprüft werden kann, ob das Memory-System eines KI-Agenten relevante Antworten und Kontextinformationen erfolgreich abrufen kann.
+- **Warum relevant:** Hilft Entwicklern von KI-Agenten, die Retrieval-Leistung und Speicherarchitektur ihrer Systeme messbar zu evaluieren.
 
-### [Experimenting with the proposed Cross-Origin Storage API in Transformers.js](https://huggingface.co/blog/cross-origin-storage)
+### [Is it agentic enough? Benchmarking open models on your own tooling](https://huggingface.co/blog/is-it-agentic-enough)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Testet die vorgeschlagene Cross-Origin Storage API im Kontext von Transformers.js zur effizienten Speicherung von Modellen im Webbrowser.
-- **Warum relevant:** Kann das mehrfache Herunterladen großer KI-Modelle über verschiedene Webseiten hinweg verhindern und In-Browser-KI performanter machen.
+- **Was es macht:** Zeigt Methoden zum Benchmarking von Open-Source-Modellen auf, um deren Leistungsfähigkeit im Umgang mit eigenen, benutzerdefinierten Tools zu testen.
+- **Warum relevant:** Ermöglicht Anwendern festzustellen, ob offene Modelle für spezifische Agenten-Workflows und Werkzeuge ausreichend verlässlich agieren.
