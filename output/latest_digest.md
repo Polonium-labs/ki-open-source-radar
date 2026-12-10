@@ -1,35 +1,35 @@
-# KI & Open-Source Radar – 2026-12-09
+# KI & Open-Source Radar – 2026-12-10
 
 _Automatisch kuratierte Auswahl aus 12 geprüften Neuerscheinungen._
 
 ---
 
-### [Secret scanning for GitHub Actions workflow logs is generally available](https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/)
+### [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Das Secret Scanning für Workflow-Logs in GitHub Actions ist nun allgemein verfügbar und markiert unterstützte Zugangsdaten, die in Protokollen offengelegt werden, zusätzlich zur automatischen Maskierung.
-- **Warum relevant:** Schützt CI/CD-Pipelines vor unbemerkt geleakten Tokens und API-Schlüsseln in Build-Logs.
+- **Was es macht:** Ermöglicht die programmatische Nutzung von Tool-Calling in der GitHub Copilot CLI, der Copilot-App sowie über das Copilot SDK in einer Public Preview.
+- **Warum relevant:** Entwickler können Copilot programmatisch mit eigenen Werkzeugen und Schnittstellen in ihren Workflows verknüpfen.
 
-### [Manage custom pattern dry runs via REST API](https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/)
+### [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Ermöglicht das Starten, Überwachen und Abbrechen von Testläufen (Dry Runs) für benutzerdefinierte Secret-Scanning-Muster über die REST-API.
-- **Warum relevant:** Erleichtert Entwicklern die automatisierte Validierung und Skalierung eigener Sicherheitsmuster in DevSecOps-Workflows.
+- **Was es macht:** Bietet die Möglichkeit, agentengenerierte Ausgaben, Pläne, Recherchen, Links und Visualisierungen als Artefakte direkt an ein GitHub Issue anzuhängen.
+- **Warum relevant:** Entwickler und KI-Anwender erhalten einen festen Ablageort für Kontext und Resultate aus automatisierten Agentenläufen.
 
-### [Dependabot alerts now pause on inactive repositories](https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/)
+### [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Pausiert Dependabot-Benachrichtigungen für Repositories ohne Aktivität im vergangenen Jahr und archiviert bestehende Alerts mit der Option auf Wiederherstellung.
-- **Warum relevant:** Reduziert Benachrichtigungs-Rauschen für Maintainer und Organisationen mit vielen ungenutzten Archiv-Projekten.
+- **Was es macht:** Führt getrennte Commit-Identitäten für verschiedene Accounts ein und nutzt GitHub Copilot, um Dateiänderungen automatisch in zielgerichtete Commits zu gruppieren.
+- **Warum relevant:** Vereinfacht die Pflege sauberer Git-Verläufe und optimiert die Verwaltung mehrerer Accounts auf demselben System.
 
-### [GitHub Copilot in Visual Studio — November update](https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/)
+### [Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Bringt mehr Kontrolle über Kontext, Berechtigungen und Tools für GitHub Copilot innerhalb der Visual Studio-Entwicklungsumgebung.
-- **Warum relevant:** Entwickler können den KI-Assistenten feiner auf die eigene Codebasis und bestehende Berechtigungsrichtlinien abstimmen.
+- **Was es macht:** Ermöglicht es Entwicklern, Bilder per Chat-Prompt direkt in Copilot zu erzeugen und als Datei im Projekt abzuspeichern.
+- **Warum relevant:** Erlaubt das schnelle Bereitstellen grafischer Assets direkt innerhalb der gewohnten Entwicklungsumgebung.
 
-### [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
+### [From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot](https://huggingface.co/blog/amazon/strands-lerobot-hub-to-hardware)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Führt das Tool `recall-eval` ein, mit dem überprüft werden kann, ob das Memory-System eines KI-Agenten relevante Antworten und Kontextinformationen erfolgreich abrufen kann.
-- **Warum relevant:** Hilft Entwicklern von KI-Agenten, die Retrieval-Leistung und Speicherarchitektur ihrer Systeme messbar zu evaluieren.
+- **Was es macht:** Demonstriert den Einsatz von Modellen des Hugging Face Hubs auf Roboter-Hardware unter Verwendung von Strands Agents und der Open-Source-Bibliothek LeRobot.
+- **Warum relevant:** Zeigt Entwicklern praktische Integrationswege, um KI-Modelle in physische Robotik-Systeme zu überführen.
 
-### [Is it agentic enough? Benchmarking open models on your own tooling](https://huggingface.co/blog/is-it-agentic-enough)
+### [Migrating Your GitHub CI to Hugging Face Jobs](https://huggingface.co/blog/github-ci-hf-jobs)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Zeigt Methoden zum Benchmarking von Open-Source-Modellen auf, um deren Leistungsfähigkeit im Umgang mit eigenen, benutzerdefinierten Tools zu testen.
-- **Warum relevant:** Ermöglicht Anwendern festzustellen, ob offene Modelle für spezifische Agenten-Workflows und Werkzeuge ausreichend verlässlich agieren.
+- **Was es macht:** Erläutert die Migration von kontinuierlichen Integrations-Pipelines von GitHub CI hin zu Hugging Face Jobs.
+- **Warum relevant:** Bietet ML-Entwicklern eine Anleitung, um Test- und Build-Prozesse auf die Infrastruktur von Hugging Face zu verlagern.
