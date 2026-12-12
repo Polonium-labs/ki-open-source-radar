@@ -1,35 +1,35 @@
-# KI & Open-Source Radar – 2026-12-10
+# KI & Open-Source Radar – 2026-12-12
 
-_Automatisch kuratierte Auswahl aus 12 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 8 geprüften Neuerscheinungen._
 
 ---
 
-### [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Ermöglicht die programmatische Nutzung von Tool-Calling in der GitHub Copilot CLI, der Copilot-App sowie über das Copilot SDK in einer Public Preview.
-- **Warum relevant:** Entwickler können Copilot programmatisch mit eigenen Werkzeugen und Schnittstellen in ihren Workflows verknüpfen.
-
-### [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Bietet die Möglichkeit, agentengenerierte Ausgaben, Pläne, Recherchen, Links und Visualisierungen als Artefakte direkt an ein GitHub Issue anzuhängen.
-- **Warum relevant:** Entwickler und KI-Anwender erhalten einen festen Ablageort für Kontext und Resultate aus automatisierten Agentenläufen.
-
-### [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Führt getrennte Commit-Identitäten für verschiedene Accounts ein und nutzt GitHub Copilot, um Dateiänderungen automatisch in zielgerichtete Commits zu gruppieren.
-- **Warum relevant:** Vereinfacht die Pflege sauberer Git-Verläufe und optimiert die Verwaltung mehrerer Accounts auf demselben System.
-
-### [Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Ermöglicht es Entwicklern, Bilder per Chat-Prompt direkt in Copilot zu erzeugen und als Datei im Projekt abzuspeichern.
-- **Warum relevant:** Erlaubt das schnelle Bereitstellen grafischer Assets direkt innerhalb der gewohnten Entwicklungsumgebung.
-
-### [From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot](https://huggingface.co/blog/amazon/strands-lerobot-hub-to-hardware)
+### [Introducing Mellum2: A 12B Mixture-of-Experts Model by JetBrains](https://huggingface.co/blog/JetBrains/mellum2-launch)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Demonstriert den Einsatz von Modellen des Hugging Face Hubs auf Roboter-Hardware unter Verwendung von Strands Agents und der Open-Source-Bibliothek LeRobot.
-- **Warum relevant:** Zeigt Entwicklern praktische Integrationswege, um KI-Modelle in physische Robotik-Systeme zu überführen.
+- **Was es macht:** JetBrains stellt Mellum2 vor, ein neues 12-Milliarden-Parameter-Modell, das auf einer Mixture-of-Experts-Architektur (MoE) basiert.
+- **Warum relevant:** Bietet Entwicklern Zugriff auf ein neues MoE-Modell aus dem Entwicklerwerkzeug-Ökosystem von JetBrains.
 
-### [Migrating Your GitHub CI to Hugging Face Jobs](https://huggingface.co/blog/github-ci-hf-jobs)
+### [Holo3.1: Fast & Local Computer Use Agents](https://huggingface.co/blog/Hcompany/holo31)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Erläutert die Migration von kontinuierlichen Integrations-Pipelines von GitHub CI hin zu Hugging Face Jobs.
-- **Warum relevant:** Bietet ML-Entwicklern eine Anleitung, um Test- und Build-Prozesse auf die Infrastruktur von Hugging Face zu verlagern.
+- **Was es macht:** Holo3.1 implementiert schnelle, lokal ausführbare Agenten für die direkte Interaktion mit Computersystemen ("Computer Use").
+- **Warum relevant:** Ermöglicht Entwicklern den Betrieb von Systemsteuerungs-Agenten auf lokaler Hardware ohne zwingende Cloud-Abhängigkeit.
+
+### [Designing the hf CLI as an agent-optimized way to work with the Hub](https://huggingface.co/blog/hf-cli-for-agents)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Das Command-Line-Interface `hf` wurde spezifisch dafür entworfen, autonomen Agenten eine optimierte Schnittstelle zur Interaktion mit dem Hugging Face Hub zu bieten.
+- **Warum relevant:** Vereinfacht Entwicklern die Einbindung des Hugging Face Hubs in agentische Toolchains und automatisierte Workflows.
+
+### [The Open Source Community is backing OpenEnv for Agentic RL](https://huggingface.co/blog/openenv-agentic-rl)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Mit OpenEnv wird eine von der Open-Source-Community getragene Umgebung für agentisches Reinforcement Learning (Agentic RL) bereitgestellt.
+- **Warum relevant:** Schafft eine offene Grundlage für das Training und Experimentieren mit RL-basierten KI-Agenten.
+
+### [Severity filters for GitHub Copilot code review](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Erlaubt es Entwicklern über eine neue Repository-Einstellung zu filtern, ab welchem Schweregrad (Severity) GitHub Copilot Kommentare in Pull-Request-Reviews hinterlässt.
+- **Warum relevant:** Verringert Benachrichtigungsrauschen bei automatisierten Code-Reviews und fokussiert Teams auf relevante Probleme.
+
+### [Reachy Mini goes fully local](https://huggingface.co/blog/local-reachy-mini-conversation)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Ermöglicht den vollständig lokalen Betrieb der Konversationsfunktionen für die Roboter-Plattform Reachy Mini.
+- **Warum relevant:** Erleichtert Entwicklern die datenschutzkonforme und latenzarme Umsetzung lokaler Sprach- und Robotik-Anwendungen.
