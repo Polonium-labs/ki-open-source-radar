@@ -1,35 +1,40 @@
 # KI & Open-Source Radar – 2026-12-12
 
-_Automatisch kuratierte Auswahl aus 8 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 9 geprüften Neuerscheinungen._
 
 ---
 
-### [Introducing Mellum2: A 12B Mixture-of-Experts Model by JetBrains](https://huggingface.co/blog/JetBrains/mellum2-launch)
+### [OlmoEarth v1.1: A more efficient family of Earth observation models](https://huggingface.co/blog/allenai/olmoearth-v1-1)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** JetBrains stellt Mellum2 vor, ein neues 12-Milliarden-Parameter-Modell, das auf einer Mixture-of-Experts-Architektur (MoE) basiert.
-- **Warum relevant:** Bietet Entwicklern Zugriff auf ein neues MoE-Modell aus dem Entwicklerwerkzeug-Ökosystem von JetBrains.
+- **Was es macht:** Stellt eine überarbeitete, effizientere Modellfamilie für Erdbeobachtungsaufgaben und Geodatenanalyse vor.
+- **Warum relevant:** Bietet Entwicklern und Forschern ressourcenschonende Modelle zur Verarbeitung von Erdbeobachtungsdaten.
 
-### [Holo3.1: Fast & Local Computer Use Agents](https://huggingface.co/blog/Hcompany/holo31)
+### [vLLM V0 to V1: Correctness Before Corrections in RL](https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Holo3.1 implementiert schnelle, lokal ausführbare Agenten für die direkte Interaktion mit Computersystemen ("Computer Use").
-- **Warum relevant:** Ermöglicht Entwicklern den Betrieb von Systemsteuerungs-Agenten auf lokaler Hardware ohne zwingende Cloud-Abhängigkeit.
+- **Was es macht:** Behandelt den architektonischen Übergang von vLLM V0 zu V1 mit speziellem Fokus auf korrekte Implementierungen im Reinforcement Learning.
+- **Warum relevant:** Relevant für Entwickler, die Inferenz- und Trainings-Serving via vLLM für RL-Pipelines stabil und fehlerfrei betreiben wollen.
 
-### [Designing the hf CLI as an agent-optimized way to work with the Hub](https://huggingface.co/blog/hf-cli-for-agents)
+### [Granite 4.1 LLMs: How They’re Built](https://huggingface.co/blog/ibm-granite/granite-4-1)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Das Command-Line-Interface `hf` wurde spezifisch dafür entworfen, autonomen Agenten eine optimierte Schnittstelle zur Interaktion mit dem Hugging Face Hub zu bieten.
-- **Warum relevant:** Vereinfacht Entwicklern die Einbindung des Hugging Face Hubs in agentische Toolchains und automatisierte Workflows.
+- **Was es macht:** Gibt technische Einblicke in die Architektur und den Trainingsprozess der neuen Sprachmodellreihe Granite 4.1.
+- **Warum relevant:** Bietet Entwicklern detaillierte Einblicke in Designentscheidungen und Trainingsmethoden moderner Enterprise-Foundation-Modelle.
 
-### [The Open Source Community is backing OpenEnv for Agentic RL](https://huggingface.co/blog/openenv-agentic-rl)
+### [Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents](https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Mit OpenEnv wird eine von der Open-Source-Community getragene Umgebung für agentisches Reinforcement Learning (Agentic RL) bereitgestellt.
-- **Warum relevant:** Schafft eine offene Grundlage für das Training und Experimentieren mit RL-basierten KI-Agenten.
+- **Was es macht:** Führt ein kompaktes, multimodales Modell mit Unterstützung für lange Kontexte ein, ausgelegt für Agenten-Workflows über Dokumente, Audio und Video.
+- **Warum relevant:** Ermöglicht den effizienten Bau multimodaler Agenten, die mehrere Medientypen in langen Kontextfenstern zusammenhängend verarbeiten müssen.
 
-### [Severity filters for GitHub Copilot code review](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/)
+### [Building Blocks for Foundation Model Training and Inference on AWS](https://huggingface.co/blog/amazon/foundation-model-building-blocks)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Beschreibt modulare Architekturkomponenten für das Training und die Inferenz von Foundation Models in der AWS-Infrastruktur.
+- **Warum relevant:** Dient MLOps- und Cloud-Entwicklern als Leitfaden zur Skalierung eigener Modell-Pipelines auf AWS.
+
+### [GPT-6.3 Astra in GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Erlaubt es Entwicklern über eine neue Repository-Einstellung zu filtern, ab welchem Schweregrad (Severity) GitHub Copilot Kommentare in Pull-Request-Reviews hinterlässt.
-- **Warum relevant:** Verringert Benachrichtigungsrauschen bei automatisierten Code-Reviews und fokussiert Teams auf relevante Probleme.
+- **Was es macht:** Macht OpenAIs Modell GPT-6.3 Astra allgemein verfügbar in GitHub Copilot, spezialisiert auf agentenbasierte Entwicklung, langlaufende Aufgaben und Terminal-Arbeiten.
+- **Warum relevant:** Bringt erweiterte Problemlösungskompetenzen für komplexe Coding- und CLI-Workflows direkt in die Entwicklerumgebung.
 
-### [Reachy Mini goes fully local](https://huggingface.co/blog/local-reachy-mini-conversation)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Ermöglicht den vollständig lokalen Betrieb der Konversationsfunktionen für die Roboter-Plattform Reachy Mini.
-- **Warum relevant:** Erleichtert Entwicklern die datenschutzkonforme und latenzarme Umsetzung lokaler Sprach- und Robotik-Anwendungen.
+### [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Startet die Public Preview zur programmatischen Nutzung von Decision Models über das GitHub Copilot SDK und alle Copilot-Clients.
+- **Warum relevant:** Erlaubt Entwicklern, Entscheidungsmodelle automatisiert in eigene Workflows und Toolchains über das offizielle SDK einzubinden.
