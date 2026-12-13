@@ -1,40 +1,35 @@
-# KI & Open-Source Radar – 2026-12-12
+# KI & Open-Source Radar – 2026-12-13
 
-_Automatisch kuratierte Auswahl aus 9 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 6 geprüften Neuerscheinungen._
 
 ---
 
-### [OlmoEarth v1.1: A more efficient family of Earth observation models](https://huggingface.co/blog/allenai/olmoearth-v1-1)
+### [DeepSeek-V4: a million-token context that agents can actually use](https://huggingface.co/blog/deepseekv4)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt eine überarbeitete, effizientere Modellfamilie für Erdbeobachtungsaufgaben und Geodatenanalyse vor.
-- **Warum relevant:** Bietet Entwicklern und Forschern ressourcenschonende Modelle zur Verarbeitung von Erdbeobachtungsdaten.
+- **Was es macht:** Behandelt DeepSeek-V4 und dessen Kontextfenster von einer Million Token, das für den praktischen Einsatz in KI-Agenten optimiert ist.
+- **Warum relevant:** Ermöglicht Entwicklern den Einsatz extrem langer Kontexte in agentenbasierten Workflows.
 
-### [vLLM V0 to V1: Correctness Before Corrections in RL](https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections)
+### [QIMMA قِمّة ⛰: A Quality-First Arabic LLM Leaderboard](https://huggingface.co/blog/tiiuae/qimma-arabic-leaderboard)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Behandelt den architektonischen Übergang von vLLM V0 zu V1 mit speziellem Fokus auf korrekte Implementierungen im Reinforcement Learning.
-- **Warum relevant:** Relevant für Entwickler, die Inferenz- und Trainings-Serving via vLLM für RL-Pipelines stabil und fehlerfrei betreiben wollen.
+- **Was es macht:** Stellt ein auf Qualitätskriterien fokussiertes Leaderboard zur Evaluierung arabischsprachiger Large Language Models vor.
+- **Warum relevant:** Bietet Entwicklern und Anwendern eine standardisierte Vergleichsbasis für Modelle im arabischen Sprachraum.
 
-### [Granite 4.1 LLMs: How They’re Built](https://huggingface.co/blog/ibm-granite/granite-4-1)
+### [Ecom-RLVE: Adaptive Verifiable Environments for E-Commerce Conversational Agents](https://huggingface.co/blog/ecom-rlve)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Gibt technische Einblicke in die Architektur und den Trainingsprozess der neuen Sprachmodellreihe Granite 4.1.
-- **Warum relevant:** Bietet Entwicklern detaillierte Einblicke in Designentscheidungen und Trainingsmethoden moderner Enterprise-Foundation-Modelle.
+- **Was es macht:** Führt adaptive, überprüfbare Umgebungen für das Training und Testen dialogorientierter E-Commerce-Agenten ein.
+- **Warum relevant:** Hilft Entwicklern bei der Verifikation und Leistungsbewertung von Conversational Agents im Online-Handel.
 
-### [Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents](https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence)
+### [Training and Finetuning Multimodal Embedding & Reranker Models with Sentence Transformers](https://huggingface.co/blog/train-multimodal-sentence-transformers)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Führt ein kompaktes, multimodales Modell mit Unterstützung für lange Kontexte ein, ausgelegt für Agenten-Workflows über Dokumente, Audio und Video.
-- **Warum relevant:** Ermöglicht den effizienten Bau multimodaler Agenten, die mehrere Medientypen in langen Kontextfenstern zusammenhängend verarbeiten müssen.
+- **Was es macht:** Beschreibt das Training und Finetuning von multimodalen Embedding- sowie Reranker-Modellen mittels Sentence Transformers.
+- **Warum relevant:** Erlaubt Entwicklern die Anpassung eigener multimodaler Repräsentationen für Retrieval- und RAG-Pipelines.
 
-### [Building Blocks for Foundation Model Training and Inference on AWS](https://huggingface.co/blog/amazon/foundation-model-building-blocks)
+### [Inside VAKRA: Reasoning, Tool Use, and Failure Modes of Agents](https://huggingface.co/blog/ibm-research/vakra-benchmark-analysis)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt modulare Architekturkomponenten für das Training und die Inferenz von Foundation Models in der AWS-Infrastruktur.
-- **Warum relevant:** Dient MLOps- und Cloud-Entwicklern als Leitfaden zur Skalierung eigener Modell-Pipelines auf AWS.
+- **Was es macht:** Untersucht Reasoning, Werkzeugnutzung (Tool Use) und typische Fehlermuster von KI-Agenten anhand des VAKRA-Benchmarks.
+- **Warum relevant:** Liefert Entwicklern Einblicke in Fehlerquellen autonomer Agentensysteme zur gezielten Fehlervermeidung.
 
-### [GPT-6.3 Astra in GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Macht OpenAIs Modell GPT-6.3 Astra allgemein verfügbar in GitHub Copilot, spezialisiert auf agentenbasierte Entwicklung, langlaufende Aufgaben und Terminal-Arbeiten.
-- **Warum relevant:** Bringt erweiterte Problemlösungskompetenzen für komplexe Coding- und CLI-Workflows direkt in die Entwicklerumgebung.
-
-### [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Startet die Public Preview zur programmatischen Nutzung von Decision Models über das GitHub Copilot SDK und alle Copilot-Clients.
-- **Warum relevant:** Erlaubt Entwicklern, Entscheidungsmodelle automatisiert in eigene Workflows und Toolchains über das offizielle SDK einzubinden.
+### [Multimodal Embedding & Reranker Models with Sentence Transformers](https://huggingface.co/blog/multimodal-sentence-transformers)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Behandelt die Unterstützung und den Einsatz multimodaler Embedding- und Reranker-Modelle innerhalb der Bibliothek Sentence Transformers.
+- **Warum relevant:** Ermöglicht KI-Anwendern die direkte Nutzung multimodaler Such- und Rankingverfahren über eine etablierte Open-Source-Schnittstelle.
