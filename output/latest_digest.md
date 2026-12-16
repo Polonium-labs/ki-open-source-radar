@@ -1,40 +1,35 @@
-# KI & Open-Source Radar – 2026-12-15
+# KI & Open-Source Radar – 2026-12-16
 
-_Automatisch kuratierte Auswahl aus 8 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 12 geprüften Neuerscheinungen._
 
 ---
 
-### [Holotron-12B - High Throughput Computer Use Agent](https://huggingface.co/blog/Hcompany/holotron-12b)
+### [GGML and llama.cpp join HF to ensure the long-term progress of Local AI](https://huggingface.co/blog/ggml-joins-hf)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt mit Holotron-12B ein 12-Milliarden-Parameter-Modell vor, das auf hohen Durchsatz bei der Computer-Bedienung durch KI-Agenten ausgelegt ist.
-- **Warum relevant:** Ermöglicht Entwicklern den Einsatz eines spezialisierten Agentenmodells zur automatisierten Interaktion mit Computersystemen.
+- **Was es macht:** Die Open-Source-Projekte GGML und llama.cpp schließen sich Hugging Face an, um die langfristige Weiterentwicklung lokaler KI-Inferenz zu sichern.
+- **Warum relevant:** Garantiert Stabilität und Weiterentwicklung zweier der wichtigsten Werkzeuge zur lokalen Ausführung von Sprachmodellen.
 
-### [A New Framework for Evaluating Voice Agents (EVA)](https://huggingface.co/blog/ServiceNow-AI/eva)
+### [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Führt mit EVA ein dediziertes Framework zur standardisierten Evaluierung von sprachbasierten KI-Agenten ein.
-- **Warum relevant:** Schließt eine Lücke beim systematischen Benchmarking und der Qualitätsprüfung von Voice-Agent-Architekturen.
+- **Was es macht:** Ermöglicht die lokale Generierung von Bildern, Videos und Musik direkt im Webbrowser.
+- **Warum relevant:** Entwickler können generative Medienfunktionen in Webanwendungen integrieren, ohne auf serverseitige Inferenz-Infrastruktur angewiesen zu sein.
 
-### [Build a Domain-Specific Embedding Model in Under a Day](https://huggingface.co/blog/nvidia/domain-specific-embedding-finetune)
+### [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt eine Methode und Best Practices, um domänenspezifische Text-Embedding-Modelle innerhalb eines Tages feinabzustimmen.
-- **Warum relevant:** Reduziert Entwicklungszeit und Kosten bei der Optimierung von Embedding-Modellen für spezialisierte RAG-Anwendungen.
+- **Was es macht:** Veröffentlicht drei kompakte Open-Source-Modelle für Text-to-Speech mit Dateigrößen zwischen 12 MB und 22 MB.
+- **Warum relevant:** Erlaubt Entwicklern die Integration performanter Sprachausgabe in Umgebungen mit minimalem Speicherplatz und auf Edge-Geräten.
 
-### [Keep the Tokens Flowing: Lessons from 16 Open-Source RL Libraries](https://huggingface.co/blog/async-rl-training-landscape)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Fasst architektonische Muster und Erfahrungen aus der Analyse von 16 Open-Source-Bibliotheken für Reinforcement Learning zusammen.
-- **Warum relevant:** Bietet Entwicklern von RL-Systemen technische Leitlinien zur Optimierung von Datendurchsatz und Trainingspipelines.
-
-### [Package firewall now supports Python packages](https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/)
+### [Kimi K3.1 Pro is now available in GitHub Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Prüft aus PyPI bezogene Python-Pakete automatisch gegen hinterlegte Unternehmensrichtlinien und erweitert den bisherigen Schutz für npm.
-- **Warum relevant:** Erhöht die Sicherheit der Software-Lieferkette in Python-Umgebungen direkt auf Organisationsebene.
+- **Was es macht:** Integriert Moonshot AIs Open-Weight-Modell Kimi K3.1 Pro für mehrstufige Coding-Aufgaben allgemein verfügbar in GitHub Copilot.
+- **Warum relevant:** Entwickler erhalten ein zusätzliches, spezialisiertes Modell für komplexe Multi-Step-Programmierabläufe.
 
-### [npm to end direct publishing with bypass-2FA tokens](https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Setzt eine Frist bis zum 28. Februar 2027, um das direkte Veröffentlichen von npm-Paketen mit Tokens zu beenden, die die Zwei-Faktor-Authentifizierung umgehen.
-- **Warum relevant:** Betreiber von CI/CD-Pipelines und npm-Maintainer müssen ihre automatisierten Publishing-Workflows rechtzeitig auf sicherere Mechanismen umstellen.
-
-### [Training mRNA Language Models Across 25 Species for $165](https://huggingface.co/blog/OpenMed/training-mrna-models-25-species)
+### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Zeigt auf, wie mRNA-Sprachmodelle über 25 biologische Spezies hinweg mit Rechenkosten von lediglich 165 US-Dollar trainiert werden können.
-- **Warum relevant:** Demonstriert Methoden zur extremen Kostensenkung beim Training wissenschaftlicher Basismodelle für Life-Science-Anwendungen.
+- **Was es macht:** Ermöglicht Tabular In-Context Learning für LLMs über ein dediziertes tabellarisches Sprachvorhersagemodell.
+- **Warum relevant:** Verbessert die direkte Analyse und Vorhersage auf strukturierten Tabellendaten innerhalb von LLM-Pipelines.
+
+### [On-demand secret scanning expands to VS Code Chat](https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Erweitert das On-Demand-Scannen nach Geheimnissen auf Copilot-Sitzungen in VS Code Chat, ergänzend zu CLI, App und SDK.
+- **Warum relevant:** Verhindert das versehentliche Teilen sensibler Tokens und Schlüssel bei der Interaktion mit KI-Assistenten im Editor.
