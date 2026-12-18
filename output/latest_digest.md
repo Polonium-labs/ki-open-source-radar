@@ -1,35 +1,35 @@
-# KI & Open-Source Radar – 2026-12-17
+# KI & Open-Source Radar – 2026-12-18
 
-_Automatisch kuratierte Auswahl aus 10 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 9 geprüften Neuerscheinungen._
 
 ---
 
-### [GitHub Copilot is now generally available in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Integriert GitHub Copilot und dessen agentenbasierte Programmierfunktionen direkt in den integrierten Coding-Assistenten von Xcode 27.3, ohne dass eine Beta-Version erforderlich ist.
-- **Warum relevant:** Entwickler im Apple-Ökosystem können KI-gestützte Code-Vervollständigung und Assistenten-Workflows nun nativ und stabil in Xcode nutzen.
-
-### [Assign code scanning alerts to agentic autofix via REST API](https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Ermöglicht es, über die GitHub-REST-API bis zu 25 Code-Scanning-Warnungen aus demselben Repository gebündelt einer automatisierten Autofix-Sitzung zuzuweisen.
-- **Warum relevant:** Entwickler und SecOps-Teams können die automatische Behebung von Code-Schwachstellen nahtlos per Skript in CI/CD-Pipelines integrieren.
-
-### [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/)
-- **Quelle:** GitHub Changelog
-- **Was es macht:** Setzt ab GitHub CLI Version 2.108 bei der Anmeldung über den OAuth-Device-Flow standardmäßig auf kurzlebige Access-Tokens.
-- **Warum relevant:** Reduziert das Sicherheitsrisiko langlebiger Anmeldedaten auf Entwickler-Rechnern bei der Nutzung der CLI im Terminal.
-
-### [We Got Claude to Build CUDA Kernels and teach open models!](https://huggingface.co/blog/upskill)
+### [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Beschreibt einen Ansatz, bei dem Claude zur Erstellung optimierter CUDA-Kernel eingesetzt wird, um dieses Wissen anschließend an offene Modelle weiterzugeben.
-- **Warum relevant:** Zeigt Methoden auf, wie proprietäre High-End-LLMs zur Hardware-Optimierung und zum Trainieren von Open-Source-Modellen genutzt werden können.
+- **Was es macht:** Stellt LoRA-Adapter für Qwen4 vor, die mit einem einzigen Adapter effizientes agentenbasiertes Coden über verschiedene Reasoning-Stufen hinweg unterstützen.
+- **Warum relevant:** Entwickler können Coding-Agenten ressourcenschonend einsetzen, ohne für unterschiedliche Denkebenen separate Adapter vorhalten zu müssen.
 
-### [Unlocking Agentic RL Training for GPT-OSS: A Practical Retrospective](https://huggingface.co/blog/LinkedIn/gpt-oss-agentic-rl)
+### [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Bietet einen technischen Erfahrungsbericht über das Training von agentenbasiertem Reinforcement Learning (RL) für Open-Source-GPT-Modelle.
-- **Warum relevant:** Liefert praktische Erkenntnisse und Best Practices für Entwickler, die eigene agentenbasierte Systeme mit Open-Source-LLMs via RL trainieren möchten.
+- **Was es macht:** Implementiert Bildsegmentierung und textfreies Pointing direkt in die Inferenz-Engine vLLM für das multimodale Modell Molmo 3.
+- **Warum relevant:** Erlaubt Entwicklern, visuelle Lokalisierungs- und Zeigefunktionen in schnellen vLLM-Inferenzpipelines zu nutzen.
 
-### [AssetOpsBench: Bridging the Gap Between AI Agent Benchmarks and Industrial Reality](https://huggingface.co/blog/ibm-research/assetopsbench-playground-on-hugging-face)
+### [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
 - **Quelle:** Hugging Face - Blog
-- **Was es macht:** Stellt einen Benchmark und Playground bereit, der die Fähigkeiten von KI-Agenten unter realen industriellen Bedingungen und Anforderungen testet.
-- **Warum relevant:** Schließt die Lücke zwischen theoretischen Agenten-Benchmarks und praktischen Anforderungen im operativen Industrieeinsatz.
+- **Was es macht:** Beschreibt den Einsatz von Granite Switch 4.1.2 zur Unterstützung und Erweiterung bestehender Frontier-Modelle.
+- **Warum relevant:** Hilft KI-Architekten dabei, Closed- oder Open-Source-Spitzenmodelle über Switch-Mechanismen effizienter zu ergänzen.
+
+### [List GitHub Code Quality findings with the GitHub MCP server](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Ergänzt den GitHub MCP-Server um das Tool `list_code_quality_findings`, mit dem KI-Agenten Code-Quality-Ergebnisse in Repositories direkt abrufen und triagieren können, ohne manuelle Suchschritte.
+- **Warum relevant:** Erleichtert es Entwicklern, automatisierte MCP-basierte Agenten für die Code-Analyse und Fehlerbehebung in bestehende Repositories einzubinden.
+
+### [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Erlaubt die Synchronisation von eigenen Skills, benutzerdefinierten Agenten und Instruktionen für GitHub Copilot über das persönliche Dotfiles-Repository in die Cloud.
+- **Warum relevant:** Entwickler behalten ihre maßgeschneiderten Copilot-Setups und Workflows nahtlos über unterschiedliche Cloud-Entwicklungsumgebungen hinweg bei.
+
+### [Secret risk assessments now show enterprise public leaks](https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Ermittelt und zeigt in Risikoanalysen auf, wie viele Secrets durch das öffentliche GitHub-Monitoring dem eigenen Unternehmen zugeordnet wurden, selbst ohne gebuchte GitHub Secret Protection.
+- **Warum relevant:** Gibt Sicherheitsteams direkten Einblick in öffentlich exponierte Unternehmensgeheimnisse ohne zusätzliche Lizenzvoraussetzungen.
