@@ -1,15 +1,25 @@
-# KI & Open-Source Radar – 2026-12-21
+# KI & Open-Source Radar – 2026-12-22
 
-_Automatisch kuratierte Auswahl aus 2 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 4 geprüften Neuerscheinungen._
 
 ---
 
-### [GPT-Ada is now in private preview for GitHub Copilot](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/)
+### [Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** OpenAIs Modell GPT-Ada wird für eine begrenzte Kundengruppe in einer Private Preview für GitHub Copilot bereitgestellt.
-- **Warum relevant:** Entwickler erhalten damit Einblick in die Integration eines neuen OpenAI-Modells direkt in GitHub Copilot.
+- **Was es macht:** Anthropics Modelle Claude Opus 5.6 und Claude Sonnet 5.6 sind ab sofort allgemein in GitHub Copilot verfügbar.
+- **Warum relevant:** Entwickler können die neuen Claude-Modelle direkt in ihrer gewohnten Copilot-Umgebung für Programmieraufgaben einsetzen.
 
-### [Code scanning webhook for completed SARIF uploads](https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/)
+### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+- **Quelle:** Hugging Face - Blog
+- **Was es macht:** Behandelt die agentenbasierte Steuerung von Microduck mittels Prompts in der Simulationsumgebung Isaac Sim und auf der Edge-Hardware Jetson Orin Nano.
+- **Warum relevant:** Bietet KI-Anwendern und Robotik-Entwicklern Einblicke in die Umsetzung von Prompt-to-Action-Systemen auf Nvidia-Plattformen.
+
+### [Issue timeline preview on by default and draft issue status](https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Ein neuer Webhook (`code_scanning_analysis`) signalisiert den Abschluss der Verarbeitung von SARIF-Uploads in GitHub Code Scanning. Dadurch wird kontinuierliches Polling der API überflüssig.
-- **Warum relevant:** Entwickler können CI/CD- und Sicherheits-Workflows nach Code-Scans effizient und eventgesteuert automatisieren.
+- **Was es macht:** Aktiviert die fokussierte Timeline-Vorschau für GitHub-Issues standardmäßig über alle Pläne hinweg, lädt mehr Kommentare sowie Updates und führt einen Status für Issue-Entwürfe ein.
+- **Warum relevant:** Optimiert die Übersicht und Verwaltung von Diskussionen und Statusänderungen in GitHub-Repositories.
+
+### [Email notification fixes on github.com](https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/)
+- **Quelle:** GitHub Changelog
+- **Was es macht:** Behebt Fehler bei Benachrichtigungs-E-Mails auf github.com, unter anderem durch Updates an E-Mail-Headern und den Einstellungen für Pull-Request-Pushes.
+- **Warum relevant:** Gewährleistet zuverlässigere Benachrichtigungen bei Code-Änderungen in Pull Requests.
