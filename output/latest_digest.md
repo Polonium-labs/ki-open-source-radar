@@ -1,25 +1,20 @@
-# KI & Open-Source Radar – 2026-12-22
+# KI & Open-Source Radar – 2026-12-24
 
-_Automatisch kuratierte Auswahl aus 4 geprüften Neuerscheinungen._
+_Automatisch kuratierte Auswahl aus 3 geprüften Neuerscheinungen._
 
 ---
 
-### [Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)
+### [Secret scanning adds CrowdStrike and GoDaddy detectors](https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Anthropics Modelle Claude Opus 5.6 und Claude Sonnet 5.6 sind ab sofort allgemein in GitHub Copilot verfügbar.
-- **Warum relevant:** Entwickler können die neuen Claude-Modelle direkt in ihrer gewohnten Copilot-Umgebung für Programmieraufgaben einsetzen.
+- **Was es macht:** Erweitert die Erkennungsabdeckung von GitHubs Secret Scanning um spezifische Detektoren für Tokens und Zugangsdaten von CrowdStrike und GoDaddy.
+- **Warum relevant:** Verhindert das versehentliche Offenlegen kritischer Sicherheits- und Domain-Verwaltungs-Credentials im Quellcode.
 
-### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-- **Quelle:** Hugging Face - Blog
-- **Was es macht:** Behandelt die agentenbasierte Steuerung von Microduck mittels Prompts in der Simulationsumgebung Isaac Sim und auf der Edge-Hardware Jetson Orin Nano.
-- **Warum relevant:** Bietet KI-Anwendern und Robotik-Entwicklern Einblicke in die Umsetzung von Prompt-to-Action-Systemen auf Nvidia-Plattformen.
-
-### [Issue timeline preview on by default and draft issue status](https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/)
+### [Secret scanning adds a detector for Confluent](https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Aktiviert die fokussierte Timeline-Vorschau für GitHub-Issues standardmäßig über alle Pläne hinweg, lädt mehr Kommentare sowie Updates und führt einen Status für Issue-Entwürfe ein.
-- **Warum relevant:** Optimiert die Übersicht und Verwaltung von Diskussionen und Statusänderungen in GitHub-Repositories.
+- **Was es macht:** Fügt dem GitHub Secret Scanning einen Detektor zur Identifizierung von Confluent-Zugangsdaten hinzu.
+- **Warum relevant:** Schützt Streaming- und Apache-Kafka-Infrastrukturen vor unbefugtem Zugriff durch geleakte API-Schlüssel im Repository.
 
-### [Email notification fixes on github.com](https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/)
+### [Public monitoring adds alerts for generic patterns](https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/)
 - **Quelle:** GitHub Changelog
-- **Was es macht:** Behebt Fehler bei Benachrichtigungs-E-Mails auf github.com, unter anderem durch Updates an E-Mail-Headern und den Einstellungen für Pull-Request-Pushes.
-- **Warum relevant:** Gewährleistet zuverlässigere Benachrichtigungen bei Code-Änderungen in Pull Requests.
+- **Was es macht:** Zeigt in der Enterprise-Ansicht für „Public monitoring“ nun Warnungen für generische Secret-Muster an, die keinem spezifischen Provider zugeordnet sind (wie private Schlüssel und Datenbank-Verbindungszeichenfolgen).
+- **Warum relevant:** Erhöht die Sicherheit für Organisationen, indem auch generische Datenbank-Strings und Private Keys beim Durchsickern in öffentliche Repositories erfasst werden.
